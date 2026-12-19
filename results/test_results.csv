@@ -1,0 +1,19 @@
+test,status
+Interpolation rejects extrapolation,PASS
+Data rejects duplicate timestamps,PASS
+Least squares rejects constant x,PASS
+Central difference rejects zero step,PASS
+Second difference rejects zero step,PASS
+Trapezoid rejects unordered grid,PASS
+Simpson rejects odd interval count,PASS
+Simpson rejects unequal spacing,PASS
+Bisection rejects invalid bracket,PASS
+Newton rejects zero derivative,PASS
+Secant rejects equal function values,PASS
+Maximum iteration safeguard,PASS
+Fixed-point divergence is reported,PASS
+ODE rejects zero step,PASS
+Simpson exact on quadratic,PASS
+All five root methods match reference,PASS
+RK4 more accurate than Taylor and Euler at h=10,PASS
+All data restored with source labels,PASS

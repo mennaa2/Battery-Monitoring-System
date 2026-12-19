@@ -1,0 +1,13 @@
+data,step_min,method,depletion_pp,absolute_error_pp
+Rounded samples,10.0,Rectangle,41.672000000000004,1.7215578812265946
+Rounded samples,10.0,Trapezoidal,39.974000000000004,0.02355788122659419
+Rounded samples,10.0,Simpson 1/3,39.95,0.0004421187734067189
+Unrounded reference grid,10.0,Rectangle,41.67238650823673,1.7219443894633173
+Unrounded reference grid,10.0,Trapezoidal,39.97449271818885,0.024050599415438967
+Unrounded reference grid,10.0,Simpson 1/3,39.95045369458276,1.157580935284841e-05
+Unrounded reference grid,5.0,Rectangle,40.80540220661728,0.854960087843871
+Unrounded reference grid,5.0,Trapezoidal,39.95645531159334,0.0060131928199282925
+Unrounded reference grid,5.0,Simpson 1/3,39.95044284272817,7.239547628046239e-07
+Unrounded reference grid,2.5,Rectangle,40.37641889843121,0.4259767796578018
+Unrounded reference grid,2.5,Trapezoidal,39.95194545091923,0.0015033321458233218
+Unrounded reference grid,2.5,Simpson 1/3,39.950442164027876,4.525446684056078e-08

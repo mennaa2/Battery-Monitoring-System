@@ -1,0 +1,8 @@
+time_min,battery_pct,discharge_rate_pp_min,source
+0.0,100.0,0.85,Simulated sample
+10.0,91.85,0.7807,Simulated sample
+20.0,84.37,0.7171,Simulated sample
+30.0,77.775,0.6587,Interpolated
+40.0,71.18,0.605,Simulated sample
+50.0,65.38,0.5557,Simulated sample
+60.0,60.05,0.5104,Simulated sample
